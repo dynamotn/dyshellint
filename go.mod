@@ -4,4 +4,4 @@ go 1.26.5
 
 toolchain go1.26.9
 
-require mvdan.cc/sh/v3 v3.14.1
+require mvdan.cc/sh/v3 v3.15.0
